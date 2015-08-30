@@ -1,2 +1,3 @@
-Welcome to the VAMIX wiki!
-Check out the report and user manual
+Welcome to the VAMIX wiki!  
+# User Manual  
+# Report  
